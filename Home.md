@@ -1,1 +1,1 @@
-Welcome to the AR2_XT2_Homebrew_Doc wiki!
+请点击右侧的导航内容查看本操作手册具体的章节
